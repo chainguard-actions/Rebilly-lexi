@@ -1,6 +1,16 @@
 {
   "owner": "Rebilly",
   "repo": "lexi",
-  "version": "",
-  "url": "https://github.com/Rebilly/lexi"
+  "version": "v2.3.7",
+  "commit_sha": "d2ec47500bff4520e4d312120f218aa649d7bfb7",
+  "url": "https://github.com/Rebilly/lexi",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/Rebilly/lexi/v2.3.7/sha256-37c4264248e7df7c239cecf47827055b28bcf5276b399598cd885fc9a66f2866.tar.gz",
+    "sha256": "37c4264248e7df7c239cecf47827055b28bcf5276b399598cd885fc9a66f2866",
+    "size_bytes": 752454
+  }
 }
