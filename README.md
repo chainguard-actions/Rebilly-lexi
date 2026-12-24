@@ -15,6 +15,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v2.3.4 | [`v2.3.4`](https://github.com/chainguard-actions/Rebilly-lexi/tree/v2.3.4) | [`ccc3607`](https://github.com/Rebilly/lexi/commit/ccc36071310851b6013ca80f7999164e3518e282) | [`HARDENING.md`](https://github.com/chainguard-actions/Rebilly-lexi/blob/v2.3.4/HARDENING.md) |
 | v2.3.5 | [`v2.3.5`](https://github.com/chainguard-actions/Rebilly-lexi/tree/v2.3.5) | [`488dfdc`](https://github.com/Rebilly/lexi/commit/488dfdc828fc30925792e79711bb6dbffd79fb5c) | [`HARDENING.md`](https://github.com/chainguard-actions/Rebilly-lexi/blob/v2.3.5/HARDENING.md) |
 | v2.3.6 | [`v2.3.6`](https://github.com/chainguard-actions/Rebilly-lexi/tree/v2.3.6) | [`5a51754`](https://github.com/Rebilly/lexi/commit/5a517542b048ca8cb46e43f27736fed84dfb0e84) | [`HARDENING.md`](https://github.com/chainguard-actions/Rebilly-lexi/blob/v2.3.6/HARDENING.md) |
+| v2.3.7 | [`v2.3.7`](https://github.com/chainguard-actions/Rebilly-lexi/tree/v2.3.7) | [`d2ec475`](https://github.com/Rebilly/lexi/commit/d2ec47500bff4520e4d312120f218aa649d7bfb7) | [`HARDENING.md`](https://github.com/chainguard-actions/Rebilly-lexi/blob/v2.3.7/HARDENING.md) |
 
 ## Privacy
 
